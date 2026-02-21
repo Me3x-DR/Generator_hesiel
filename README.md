@@ -1,0 +1,1 @@
+Generator bezpecnych hesiel
