@@ -1,1 +1,1 @@
-Generator bezpecnych hesiel
+Jednoduchý generátor bezpečných hesiel.
